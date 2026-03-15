@@ -41,7 +41,7 @@ BuildRequires:	python3-pytest
 BuildRequires:	python3-requests >= 2.22
 BuildRequires:	python3-rich >= 13.5.2
 BuildRequires:	python3-ruamel.yaml >= 0.18.15
-BuildRequires:	python3-semantic-version >= 2.10.0
+BuildRequires:	python3-semantic_version >= 2.10.0
 BuildRequires:	python3-tomli >= 2.0.1
 BuildRequires:	python3-typing_extensions >= 4.2
 BuildRequires:	python3-urllib3 >= 2.0
